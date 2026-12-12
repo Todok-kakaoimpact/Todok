@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Todok" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/todok_cream</item>
+        <item name="android:statusBarColor">@color/todok_cream</item>
+        <item name="android:navigationBarColor">@color/todok_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <color name="todok_cream">#FFF4E1</color>
+    <color name="todok_orange">#F26B2B</color>
+</resources>

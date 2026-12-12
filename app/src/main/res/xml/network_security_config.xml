@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 개발 서버가 아직 HTTP 만 지원한다. 이 주소에만 평문 통신을 허용하고, HTTPS 서버로 옮기면 이 파일과 매니페스트 속성을 지운다. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">15.135.239.113</domain>
+    </domain-config>
+</network-security-config>
